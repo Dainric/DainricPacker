@@ -94,7 +94,7 @@ python 打包器-界面与报告/ui_regression.py --baseline # 更新基线
 
 ```
 打包器-C#源码/          C# / WPF 源码
-打包器-C++源码/         C++ 原生版源码（src / tests）
+打包器-C++源码/         C++ 原生版源码（src / tests，实验性，未随 v4.x 维护）
 打包器-单元测试/        xunit 单元测试
 打包器-安装程序/        Inno Setup 安装脚本
 打包器-界面与报告/      构建报告、UI 设计、验证脚本
