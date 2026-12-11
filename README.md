@@ -104,6 +104,7 @@ docs/images/            README 截图
 项目状态.md             开发记录与版本历史
 ```
 
+> C++ 实验分支：[experimental-cpp](https://github.com/Dainric/DainricPacker/tree/experimental-cpp)，只保留源码快照
 > 安装包、绿色版运行时、历史截图、构建产物与密钥不进入 Git；
 > 其中安装包/绿色版通过 [GitHub Releases](https://github.com/Dainric/DainricPacker/releases) 发布。
 
